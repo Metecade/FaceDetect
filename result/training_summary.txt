@@ -1,0 +1,26 @@
+Training and Testing Summary
+==================================================
+
+Configuration:
+  - Epochs: 5
+  - Batch size: 32
+  - Target samples per class: 1000
+  - Validation split: 0.2
+  - Device: cuda
+
+Final Results:
+  - Test Accuracy: 98.62%
+  - Best Validation Accuracy: 100.00%
+  - Final Training Accuracy: 100.00%
+
+Per-class Test Accuracies:
+  BlurFace: 100.00%
+  ClifBar: 100.00%
+  David: 90.57%
+  Dudek: 100.00%
+  FaceOcc1: 100.00%
+  FaceOcc2: 100.00%
+  FleetFace: 100.00%
+  Girl: 100.00%
+  Jumping: 100.00%
+  Mhyang: 100.00%

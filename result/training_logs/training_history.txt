@@ -1,0 +1,17 @@
+Training History Log
+==================================================
+
+Epoch-wise Results:
+------------------------------
+Epoch  1: Train Loss: 0.0529, Train Acc: 99.18%, Val Loss: 0.0003, Val Acc: 100.00%
+Epoch  2: Train Loss: 0.0006, Train Acc: 100.00%, Val Loss: 0.0001, Val Acc: 100.00%
+Epoch  3: Train Loss: 0.0003, Train Acc: 100.00%, Val Loss: 0.0000, Val Acc: 100.00%
+Epoch  4: Train Loss: 0.0002, Train Acc: 100.00%, Val Loss: 0.0000, Val Acc: 100.00%
+Epoch  5: Train Loss: 0.0001, Train Acc: 100.00%, Val Loss: 0.0000, Val Acc: 100.00%
+
+Best Performance:
+--------------------
+Best Validation Accuracy: 100.00% (Epoch 1)
+Corresponding Train Accuracy: 99.18%
+Final Validation Accuracy: 100.00%
+Final Training Accuracy: 100.00%
